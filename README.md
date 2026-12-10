@@ -16,3 +16,6 @@ clc ; close ; M=input('Enter the Odd Filter Length ='); Wc=input('Enter the Digi
 
 # RESULT :
 
+
+Thus design of low pass FIR digital filter using-Blackman-Window waveforms were plotted and output was verified.
+
