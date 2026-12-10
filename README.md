@@ -1,5 +1,5 @@
 # FIR-FILTER-DESIGN
-# EXP 4 D: 
+# EXP 4 E: 
 Design-of-FIR-Digital-Filter-using-Blackman-Window
 
 # AIM :  
